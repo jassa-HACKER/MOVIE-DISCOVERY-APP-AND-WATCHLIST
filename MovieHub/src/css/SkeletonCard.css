@@ -1,0 +1,132 @@
+.skeleton-card {
+  border-radius: 12px;
+  overflow: hidden;
+  background-color: var(--bg-card);
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.skeleton-poster {
+  width: 100%;
+  aspect-ratio: 2/3;
+}
+
+.skeleton-info {
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.skeleton-title {
+  height: 1rem;
+  width: 75%;
+  border-radius: 4px;
+}
+
+.skeleton-year {
+  height: 0.85rem;
+  width: 40%;
+  border-radius: 4px;
+}
+
+.skeleton-rating {
+  height: 0.85rem;
+  width: 30%;
+  border-radius: 4px;
+  margin-top: auto;
+}
+
+.skeleton-pulse {
+  background: linear-gradient(
+    90deg,
+    var(--bg-secondary) 25%,
+    var(--chip-hover) 50%,
+    var(--bg-secondary) 75%
+  );
+  background-size: 200% 100%;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+.skeleton-details {
+  position: relative;
+  min-height: 100vh;
+}
+
+.skeleton-backdrop {
+  width: 100%;
+  height: 500px;
+  border-radius: 0 0 24px 24px;
+}
+
+.skeleton-details-content {
+  display: flex;
+  gap: 2rem;
+  padding: 4rem 2rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.skeleton-details-poster {
+  width: 300px;
+  aspect-ratio: 2/3;
+  border-radius: 12px;
+  flex-shrink: 0;
+}
+
+.skeleton-details-info {
+  flex: 1;
+  padding-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.skeleton-detail-title {
+  height: 2.5rem;
+  width: 60%;
+  border-radius: 6px;
+}
+
+.skeleton-detail-meta {
+  height: 1rem;
+  width: 40%;
+  border-radius: 4px;
+}
+
+.skeleton-detail-genres {
+  height: 2rem;
+  width: 50%;
+  border-radius: 4px;
+}
+
+.skeleton-detail-overview {
+  height: 1rem;
+  width: 100%;
+  border-radius: 4px;
+}
+
+.skeleton-detail-overview-2 {
+  height: 1rem;
+  width: 80%;
+  border-radius: 4px;
+}
+
+@media (max-width: 768px) {
+  .skeleton-details-content {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .skeleton-details-poster {
+    width: 200px;
+  }
+}
+
+@keyframes pulse {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
